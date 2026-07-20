@@ -1,0 +1,33 @@
+﻿# Compiled class files
+*.class
+target/
+*.jar
+*.war
+*.ear
+
+# Log files
+logs/
+*.log
+
+# Environment variables
+.env
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploads
+uploads/
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# Spring Boot
+spring-boot-starter-parent/
